@@ -12,15 +12,15 @@ If you are interested in receiving information about future workshops, please fi
 
 <figure><table>
 <tbody><tr><td style='text-align:left;' ><b>Title</b></td>
-    <td style='text-align:left;' >Blocking the Giants: Theory and Evidence from the Great Firewall</td></tr>
+    <td style='text-align:left;' >Understanding corporate emissions data: Implications for research design</td></tr>
   <tr><td style='text-align:left;' ><b>Speaker</b></td>
-    <td style='text-align:left;' ><a href='https://www.ruiqisun.com'>Rachel Ruiqi Sun</a></td></tr>
+    <td style='text-align:left;' ><a href='https://xjtlu.globalimpact.cn/en/persons/ZhaoranGong/'>Zhaoran (Jason) Gong</a></td></tr>
   <tr><td style='text-align:left;' ><b>Affiliation</b></td>
-    <td style='text-align:left;' >University of Hong Kong</td></tr>
+    <td style='text-align:left;' >Xi'an Jiaotong-Liverpool University</td></tr>
   <tr><td style='text-align:left;' ><b>Date&amp;Time</b></td>
-    <td style='text-align:left;' >Nov 18, 2026, 9:00am-10:00am, GMT+8 /Nov 17, 2026, 5:00pm-6:00pm, PDT/Nov 17, 2026, 8:00pm-9:00pm, EDT</td></tr>
+    <td style='text-align:left;' >December 16th, 2026, 9:00am-10:00am, GMT+8 /December 15th, 2026, 5:00pm-6:00pm, PDT/December 15th, 2026, 8:00pm-9:00pm, EDT</td></tr>
   <tr><td style='text-align:left;' ><b>Abstract</b></td>
-    <td style='text-align:left;' >Trade policy increasingly targets firms and products, and evaluating these interventions requires a model with granular substitution patterns. Using an event-study design, I show that textual product similarity predicts reallocation following a ban. Motivated by this evidence, I develop a general-equilibrium trade model with oligopolistic competition. Products differ in attribute mix and quality; substitution varies continuously with product similarity. I apply it to China's Great Firewall (GFW). Removing the GFW raises Chinese consumers' app-based leisure utility but shifts profits from Chinese to foreign companies. In the benchmark calibration, removal lowers Chinese welfare by 0.146% and raises U.S. welfare by 0.311%. </td></tr></tbody>
+    <td style='text-align:left;' >Carbon emissions data are widely used in environmental and related research. This paper examines several empirical properties of greenhouse gas (GHG) emissions data that are relevant to research design and interpretation. First, the rapid increase in publicly listed firms with available GHG emissions data has changed sample composition over time. Second, emissions data are largely vendor-estimated rather than disclosed by firms. Compared with disclosure-linked observations, estimated emissions exhibit greater cross-vendor disagreement, strong associations with USD-denominated firm sales and exchange rate fluctuations against USD, and substantially less within-industry variation in emissions intensity. Third, only 5.3% of Compustat firm-year observations have disclosure-linked GHG emissions data. These findings suggest that empirical results can be sensitive to emissions data types, measurement choices, control variable selection, and sample composition. We provide research-design recommendations to account for these properties and demonstrate their value through empirical tests. </td></tr></tbody>
 </table></figure>
 
 
